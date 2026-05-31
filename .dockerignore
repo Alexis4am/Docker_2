@@ -1,0 +1,21 @@
+# Ignorar el entorno virtual local
+venv/
+env/
+
+# Ignorar archivos temporales y caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar la base de datos local de desarrollo
+instance/
+*.db
+*.sqlite3
+
+# Ignorar archivos de control de versiones y el readme
+.git/
+.gitignore
+README.md
+
+
